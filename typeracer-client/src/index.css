@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --color-c-bg: var(--bg);
+  --color-c-text: var(--text);
+  --color-c-muted: var(--muted);
+  --color-c-accent: var(--accent);
+  --color-c-error: var(--error);
+  --color-c-card: var(--card);
+}
+
+@keyframes caretBlink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+:root {
+  --bg: #323437;
+  --text: #d1d0c5;
+  --muted: #646669;
+  --accent: #e2b714;
+  --error: #da3333;
+  --card: #2c2e31;
+  --font-mono: "Roboto Mono", ui-monospace, Consolas, monospace;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-mono);
+  user-select: none;
+  transition:
+    background-color 0.3s,
+    color 0.3s;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+.cursor-letter {
+  position: relative;
+}
+
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: var(--muted) transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: var(--muted);
+  border-radius: 99px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: var(--text);
+}
